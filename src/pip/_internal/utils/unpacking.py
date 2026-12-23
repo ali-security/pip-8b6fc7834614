@@ -108,6 +108,7 @@ def is_within_directory(
 ) -> bool:
     """
     Return true if the absolute path of target is within the directory
+    (including when target is equal to the directory).
 
     When ``resolve_symlinks`` is true, resolve symlinks before comparing so
     traversal through a symlink (e.g. "link/../file") is also caught.
